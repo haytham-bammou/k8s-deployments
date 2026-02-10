@@ -1,0 +1,7 @@
+---
+- name: Deploy K8s resources
+  hosts: localhost
+  connection: local
+  gather_facts: false
+  roles:
+    - deploy
